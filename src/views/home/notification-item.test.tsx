@@ -22,27 +22,27 @@ describe("NotificationItem", () => {
       "mark-webber-reaction",
       "Unread: Mark Webber reacted to your recent post My first tournament today!1m ago",
     ],
-    ["angela-gray-follow", "Unread: Angela Gray followed you5m ago"],
+    ["angelo-gray-follow", "Unread: Angelo Gray followed you5m ago"],
     [
       "jacob-thompson-join",
       "Unread: Jacob Thompson has joined your group Chess Club1 day ago",
     ],
     [
-      "kimberly-smith-comment",
-      "Kimberly Smith commented on your picture1 week ago",
+      "kimball-smith-comment",
+      "Kimball Smith commented on your picture1 week ago",
     ],
-    ["anna-kim-leave", "Anna Kim left the group Chess Club2 weeks ago"],
+    ["anton-kim-leave", "Anton Kim left the group Chess Club2 weeks ago"],
   ])("reads %s as one sentence and its time", (id, text) => {
     expect(renderEntry(id).textContent).toBe(text);
   });
 
   it.each([
     ["mark-webber-reaction", ["Mark Webber", "My first tournament today!"]],
-    ["angela-gray-follow", ["Angela Gray"]],
+    ["angelo-gray-follow", ["Angelo Gray"]],
     ["jacob-thompson-join", ["Jacob Thompson", "Chess Club"]],
     [
-      "kimberly-smith-comment",
-      ["Kimberly Smith", "Your picture of a girl thinking over a chess board"],
+      "kimball-smith-comment",
+      ["Kimball Smith", "Your picture of a girl thinking over a chess board"],
     ],
   ])("names every link in %s", (id, names) => {
     const links = within(renderEntry(id)).getAllByRole("link");
@@ -65,7 +65,7 @@ describe("NotificationItem", () => {
   });
 
   it("leaves the avatar out of the accessibility tree", () => {
-    const row = renderEntry("angela-gray-follow");
+    const row = renderEntry("angelo-gray-follow");
 
     expect(within(row).queryByRole("img")).not.toBeInTheDocument();
   });

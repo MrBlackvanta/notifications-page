@@ -23,7 +23,7 @@ describe("NotificationsPanel", () => {
       rows.slice(0, 3),
     );
     expect(rows[0]).toContain("Mark Webber");
-    expect(rows[6]).toContain("Anna Kim");
+    expect(rows[6]).toContain("Anton Kim");
   });
 
   it("clears every unread marker when everything is marked as read", async () => {

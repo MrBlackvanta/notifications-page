@@ -1,7 +1,7 @@
-import angelaGray from "@/assets/avatars/avatar-angela-gray.webp";
-import annaKim from "@/assets/avatars/avatar-anna-kim.webp";
+import angeloGray from "@/assets/avatars/avatar-angelo-gray.webp";
+import antonKim from "@/assets/avatars/avatar-anton-kim.webp";
 import jacobThompson from "@/assets/avatars/avatar-jacob-thompson.webp";
-import kimberlySmith from "@/assets/avatars/avatar-kimberly-smith.webp";
+import kimballSmith from "@/assets/avatars/avatar-kimball-smith.webp";
 import markWebber from "@/assets/avatars/avatar-mark-webber.webp";
 import nathanPeterson from "@/assets/avatars/avatar-nathan-peterson.webp";
 import rizkyHasanuddin from "@/assets/avatars/avatar-rizky-hasanuddin.webp";
@@ -19,10 +19,10 @@ export const NOTIFICATIONS: NotificationEntry[] = [
     unread: true,
   },
   {
-    id: "angela-gray-follow",
+    id: "angelo-gray-follow",
     kind: "follow",
-    person: "Angela Gray",
-    avatar: angelaGray,
+    person: "Angelo Gray",
+    avatar: angeloGray,
     time: "5m ago",
     unread: true,
   },
@@ -46,10 +46,10 @@ export const NOTIFICATIONS: NotificationEntry[] = [
     unread: false,
   },
   {
-    id: "kimberly-smith-comment",
+    id: "kimball-smith-comment",
     kind: "comment",
-    person: "Kimberly Smith",
-    avatar: kimberlySmith,
+    person: "Kimball Smith",
+    avatar: kimballSmith,
     picture: chess,
     pictureAlt: "Your picture of a girl thinking over a chess board",
     time: "1 week ago",
@@ -65,10 +65,10 @@ export const NOTIFICATIONS: NotificationEntry[] = [
     unread: false,
   },
   {
-    id: "anna-kim-leave",
+    id: "anton-kim-leave",
     kind: "leave",
-    person: "Anna Kim",
-    avatar: annaKim,
+    person: "Anton Kim",
+    avatar: antonKim,
     group: "Chess Club",
     time: "2 weeks ago",
     unread: false,
