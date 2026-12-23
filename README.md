@@ -4,7 +4,7 @@ My solution to the [Notifications page](https://www.frontendmentor.io/challenges
 
 ![](./screenshot.webp)
 
-- Live: https://notifications-page.abdelrhman-ahmed8881.workers.dev
+- Live: https://notifications-page.abdelaal.dev
 - Code: https://github.com/MrBlackvanta/notifications-page
 
 ## Built with
