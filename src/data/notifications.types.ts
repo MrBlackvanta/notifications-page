@@ -14,5 +14,5 @@ export type NotificationEntry = NotificationBase &
     | { kind: "follow" }
     | { kind: "join" | "leave"; group: string }
     | { kind: "message"; message: string }
-    | { kind: "comment"; picture: StaticImageData }
+    | { kind: "comment"; picture: StaticImageData; pictureAlt: string }
   );

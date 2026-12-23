@@ -51,6 +51,7 @@ export const NOTIFICATIONS: NotificationEntry[] = [
     person: "Kimberly Smith",
     avatar: kimberlySmith,
     picture: chess,
+    pictureAlt: "Your picture of a girl thinking over a chess board",
     time: "1 week ago",
     unread: false,
   },

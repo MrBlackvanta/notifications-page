@@ -14,6 +14,28 @@ describe("NotificationsPanel", () => {
     expect(markAllButton()).not.toHaveAttribute("aria-disabled");
   });
 
+  it("lists the notifications newest first, unread ones marked in words", () => {
+    render(<NotificationsPanel />);
+    const rows = screen.getAllByRole("listitem").map((row) => row.textContent);
+
+    expect(rows).toHaveLength(7);
+    expect(rows.filter((text) => text.startsWith("Unread: "))).toEqual(
+      rows.slice(0, 3),
+    );
+    expect(rows[0]).toContain("Mark Webber");
+    expect(rows[6]).toContain("Anna Kim");
+  });
+
+  it("clears every unread marker when everything is marked as read", async () => {
+    const user = userEvent.setup();
+    render(<NotificationsPanel />);
+
+    await user.click(markAllButton());
+
+    expect(screen.getAllByRole("listitem")).toHaveLength(7);
+    expect(screen.queryByText("Unread:")).not.toBeInTheDocument();
+  });
+
   it("announces zero unread once everything is marked as read", async () => {
     const user = userEvent.setup();
     render(<NotificationsPanel />);
