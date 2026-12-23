@@ -48,13 +48,31 @@
     var(--font-plus-jakarta-sans), ui-sans-serif, system-ui, sans-serif;
 }
 
+@property --count {
+  syntax: "<integer>";
+  initial-value: 0;
+  inherits: false;
+}
+
+@utility v-count {
+  counter-reset: count var(--count);
+
+  &::before {
+    content: counter(count);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: --count 300ms ease-out;
+  }
+}
+
 @layer base {
   html {
     overflow-y: scroll;
   }
 
   body {
-    @apply bg-white text-body-sm font-medium text-dark-grayish-blue;
+    @apply bg-white text-body-sm font-medium text-dark-grayish-blue md:bg-page;
   }
 
   button:not(:disabled) {
