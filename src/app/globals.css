@@ -4,6 +4,45 @@
 @source not "../**/*.test.ts";
 @source not "../**/*.test.tsx";
 
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-page: #f9fafd;
+  --color-very-light-grayish-blue: #f7fafd;
+  --color-light-grayish-blue-1: #e5effa;
+  --color-light-grayish-blue-2: #dde7ee;
+  --color-grayish-blue: #6b7483;
+  --color-dark-grayish-blue: #5e6778;
+  --color-very-dark-blue: #1c202b;
+  --color-blue: #0a327b;
+  --color-red: #f65552;
+
+  --text-*: initial;
+  --text-body-sm: 0.875rem;
+  --text-body-sm--line-height: 1.125rem;
+
+  --text-body: 1rem;
+  --text-body--line-height: 1.3125rem;
+
+  --text-heading-sm: 1.25rem;
+  --text-heading-sm--line-height: 1.5625rem;
+
+  --text-heading: 1.5rem;
+  --text-heading--line-height: 1.875rem;
+
+  --tracking-*: initial;
+
+  --radius-*: initial;
+  --radius-message: 0.3125rem;
+  --radius-badge: 0.375rem;
+  --radius-thumbnail: 0.4375rem;
+  --radius-row: 0.5rem;
+  --radius-card: 0.9375rem;
+
+  --shadow-*: initial;
+  --shadow-card: 0 20px 60px rgb(73 97 168 / 0.05);
+}
+
 @theme inline {
   --font-sans:
     var(--font-plus-jakarta-sans), ui-sans-serif, system-ui, sans-serif;
@@ -15,7 +54,7 @@
   }
 
   body {
-    @apply font-medium;
+    @apply bg-white text-body-sm font-medium text-dark-grayish-blue;
   }
 
   button:not(:disabled) {
@@ -23,6 +62,6 @@
   }
 
   :focus-visible {
-    @apply outline-2 outline-offset-2 outline-current;
+    @apply outline-2 outline-offset-2 outline-blue;
   }
 }
