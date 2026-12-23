@@ -19,7 +19,7 @@ const shareImage = {
   url: "/opengraph-image.jpg",
   width: 1200,
   height: 630,
-  alt: "The Outpost notifications list with three unread updates at the top, beside the line Catch up on what’s new.",
+  alt: "The Outpost notifications list with three unread updates at the top, beside the line Your activity, in one place.",
 };
 
 export const metadata: Metadata = {

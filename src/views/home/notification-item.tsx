@@ -10,7 +10,7 @@ export default function NotificationItem({ entry }: NotificationItemProps) {
   return (
     <li
       data-unread={entry.unread || undefined}
-      className="group/row relative flex items-start gap-3.25 rounded-row py-4 pr-3 pl-4 data-unread:bg-very-light-grayish-blue motion-safe:transition-colors motion-safe:duration-200 md:gap-4.75 md:px-5 md:pt-4.5 md:pb-4.25 md:text-body"
+      className="group/row flex items-start gap-3.25 rounded-row py-4 pr-3 pl-4 data-unread:bg-very-light-grayish-blue motion-safe:transition-colors motion-safe:duration-200 md:gap-4.75 md:px-5 md:pt-4.5 md:pb-4.25 md:text-body"
     >
       <img
         src={entry.avatar.src}
