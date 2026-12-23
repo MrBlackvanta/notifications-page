@@ -54,6 +54,14 @@
   inherits: false;
 }
 
+@utility v-panel-title {
+  @apply text-heading-sm font-extrabold text-very-dark-blue md:text-heading;
+}
+
+@utility v-panel-action {
+  @apply relative after:absolute after:-inset-3.5 not-aria-disabled:hover:text-blue motion-safe:transition-colors md:text-body;
+}
+
 @utility v-count {
   counter-reset: count var(--count);
 
